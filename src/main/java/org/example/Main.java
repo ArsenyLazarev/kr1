@@ -110,7 +110,7 @@ public class Main {
                 currentCity = hotel.getCity();
                 System.out.println("\n--- " + currentCity + " ---");
             }
-            System.out.println("  ★ " + hotel.getStars() + " - " + hotel.getName());
+            System.out.println("  * " + hotel.getStars() + " - " + hotel.getName());
         }
     }
 
@@ -138,7 +138,7 @@ public class Main {
             System.out.println("Отелей в городе '" + city + "' не найдено.");
         } else {
             for (Hotel hotel : cityHotels) {
-                System.out.println("★ " + hotel.getStars() + " - " + hotel.getName());
+                System.out.println("* " + hotel.getStars() + " - " + hotel.getName());
             }
         }
     }
